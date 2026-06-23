@@ -1,0 +1,21 @@
+table{
+    border: 1px solid black;
+    width: 50%;
+    margin: 0 auto;
+}
+
+th, td{
+    border: 1px solid black;
+}
+
+th{
+    background-color: lightgray;
+}
+
+h1{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}

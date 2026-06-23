@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Alumnos</h1>
+    <p>Ordena los siguientes alumnos haciendo click sobre la columna deseada</p>
+    <table id="alumnos">
+        <tr>
+            <th onclick="ordena_por_columna(0)" id="id">ID</th>
+            <th onclick="ordena_por_columna(1)" id="nombre">Nombre</th>
+            <th onclick="ordena_por_columna(2)" id="apellidos">Apellidos</th>
+            <th onclick="ordena_por_columna(3)" id="edad">Edad</th>
+        </tr>
+        <tr class="row">
+            <td>1</td>
+            <td>Paco</td>
+            <td>Fernández</td>
+            <td>40</td>
+        </tr>
+        <tr class="row">
+            <td>2</td>
+            <td>Ana</td>
+            <td>Martín</td>
+            <td>30</td>
+        </tr>
+        <tr class="row">
+            <td>3</td>
+            <td>Laura</td>
+            <td>López</td>
+            <td>25</td>
+        </tr>
+    </table>
+</body>
+</html>
